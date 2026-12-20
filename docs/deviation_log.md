@@ -1,0 +1,6 @@
+# Form C – Deviation Log
+
+| Date | Phase | What was changed | Why | Effect on results | Pre-registered? |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-14 | Phase 1 | Documented missing direct download link for the authors' exact Phase 1 dataset (300 train / 100 val) and code repository in the paper PDF; checked IEEE Xplore and reference [48]. | The PDF of De Zan et al. (2026) cites [48] and Ultralytics but does not provide direct public dataset/code URLs inside the paper. | Prevents direct execution on the exact original Phase 1 dataset unless obtained; requires documenting Phase 1 as "Not reproducible" on original data and/or using a documented re-implementation/proxy check. | Yes |
+| 2026-12-14 | Phase 1 | Execution split between local Windows laptop (Intel Core i7-10610U, Intel UHD Graphics, no discrete NVIDIA GPU) for scripts/logs and Google Colab (T4 GPU) for any YOLO model runs, with a <=24h compute cap. | Local hardware lacks a dedicated CUDA GPU required for timely multi-seed YOLO training. | Keeps compute feasible within the project deadline while maintaining fixed seeds and logged environments. | Yes |
