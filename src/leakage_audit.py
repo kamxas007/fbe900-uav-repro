@@ -3,8 +3,8 @@ import json
 from pathlib import Path
 
 # Change this path later if you download a proxy/Phase 2 YOLO dataset
-DATASET_ROOT = Path("datasets/uav_sample")
-OUTPUT_REPORT = Path("outputs/phase1_leakage_audit.json")
+DATASET_ROOT = Path("datasets/dut_anti_uav")
+OUTPUT_REPORT = Path("outputs/phase2_leakage_audit.json")
 
 
 def md5_file(path: Path) -> str:
