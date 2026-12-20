@@ -1,0 +1,10 @@
+{
+  "dataset_root": "datasets\\uav_sample",
+  "dataset_found": false,
+  "splits_checked": [],
+  "image_counts": {},
+  "missing_labels": [],
+  "label_issues": [],
+  "cross_split_duplicates": [],
+  "leakage_verdict": "SKIPPED_MISSING_DATA: Authors' exact Phase 1 dataset not present locally; audit script verified and ready for Phase 2 / proxy dataset."
+}
